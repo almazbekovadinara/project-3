@@ -1,0 +1,43 @@
+section {
+	h3 {
+		font-weight: 400;
+		font-size: 22px;
+		line-height: 60px;
+		padding: 15px 0;
+		color: #21243d;
+	}
+	.box {
+		display: flex;
+		gap: 40px;
+		align-items: space-between;
+		margin-top: 30px;
+		.box__text {
+			display: flex;
+			flex-direction: column;
+			h2 {
+				color: #21243d;
+			}
+			div {
+				margin-top: 20px;
+				button {
+					background: #142850;
+					padding: 5px 10px;
+					border: none;
+					border-radius: 30px;
+					color: white;
+					font-weight: 700;
+				}
+				span {
+					color: #8695a4;
+				}
+				p {
+					margin-top: 22px;
+					font-weight: 400;
+					font-size: 16px;
+					line-height: 100%;
+					color: #21243d;
+				}
+			}
+		}
+	}
+}

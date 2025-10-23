@@ -1,0 +1,37 @@
+.profile {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	margin-top: 140px;
+	gap: 115px;
+	.profile__left {
+		display: flex;
+		flex-direction: column;
+		gap: 40px;
+		h1 {
+			font-weight: 700;
+			font-size: 44px;
+			line-height: 60px;
+		}
+		p {
+			font-weight: 400;
+			font-size: 16px;
+			line-height: 130%;
+		}
+		button {
+			font-weight: 500;
+			font-size: 16px;
+			line-height: 100%;
+			background: #ff6464;
+			padding: 15px 25px;
+			border: none;
+			border-radius: 4px;
+			color: white;
+		}
+	}
+}
+
+.profile__right {
+	margin: auto;
+	box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+	border-radius: 50%;
+}
